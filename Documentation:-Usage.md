@@ -1,7 +1,7 @@
 # Items Management
 
 ## Accessing editor tools:
-![image](https://user-images.githubusercontent.com/77353979/201489035-c34f6369-a117-4ebd-afcb-aaf5bf22762e.png)
+![image](https://user-images.githubusercontent.com/77353979/201489929-b0c03a05-f6a0-453a-b238-727e5f4dea17.png)
 
 ## Creating Items
 
