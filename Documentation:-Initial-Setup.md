@@ -1,3 +1,5 @@
+## Asset Manager Configuration
+
 To start creating items, you'll need to add the data directories of the ElementusInventory_ItemData primary asset type to the Asset Manager settings on Project Settings -> Asset Manager.
 
 Example from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus):
