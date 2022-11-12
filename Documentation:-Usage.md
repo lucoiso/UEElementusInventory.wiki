@@ -1,5 +1,8 @@
 # Items Management
 
+## Accessing editor tools:
+![image](https://user-images.githubusercontent.com/77353979/201489035-c34f6369-a117-4ebd-afcb-aaf5bf22762e.png)
+
 ## Creating Items
 
 You can use either the UDataAsset creation by selecting UElementusItemData primary asset type or using the Elementus Item Creator window to create new items:
@@ -11,9 +14,6 @@ You can use either the UDataAsset creation by selecting UElementusItemData prima
 There's a custom window to view and manage the created items in editor:
 
 ![image](https://user-images.githubusercontent.com/77353979/201488982-88c741c7-5b6a-40ae-a337-57bc3e0f8596.png)
-
-## Accessing editor tools:
-![image](https://user-images.githubusercontent.com/77353979/201489035-c34f6369-a117-4ebd-afcb-aaf5bf22762e.png)
 
 # Actors & Components
 
