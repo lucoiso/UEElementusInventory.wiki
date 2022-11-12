@@ -27,4 +27,9 @@ In [Project Elementus](https://github.com/lucoiso/UEProject_Elementus) we're usi
 
 ## Elementus Inventory Component
 
-TO DO: Add description
+An UActorComponent that can be added to actors to add and manage the inventory of the component owner. Tha Elementus Inventory Package have a Elementus Inventory Component inside it to manage the items that the package contains. It's essential to handle the item datas and perform the trade between components.
+
+When you add this component to an actor, you now have the possibility to add items directly in the class, by setting the item Id, quantity and tags:
+
+![image](https://user-images.githubusercontent.com/77353979/201489295-368ad506-c0e7-492a-9dca-99982a7babd3.png)
+
