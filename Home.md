@@ -1,9 +1,11 @@
-⚠️ This documentation is still a work in progress. I'll update it soon!
+![MK_Featured_1](https://user-images.githubusercontent.com/77353979/201484347-cdbaa43e-e6d3-4d40-8b3e-2ce7de0b071e.png)
 
----
+## About
+A Unreal Engine plugin that provides a Data-Driven Inventory & Items system based on FPrimaryAssetIds and the Asset Manager.
 
-To start creating items, you'll need to add the data directories of the ElementusInventory_ItemData primary asset type to the Asset Manager settings on Project Settings -> Asset Manager.
-
-Example from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus):
-
-![image](https://user-images.githubusercontent.com/77353979/201484016-4ead1be6-e369-4875-b0a1-e458b5b8e0a5.png)
+## Links
+* [Documentation](https://github.com/lucoiso/UEElementusInventory/wiki)
+* [Example Project](https://github.com/lucoiso/UEElementusInventory_Example)
+* [Project Elementus](https://github.com/lucoiso/UEProject_Elementus)
+* [Unreal Engine Forum](https://forums.unrealengine.com/t/free-elementus-inventory-data-driven-inventory-system/617474?u=lucoiso)
+* [Email](mailto:contatolukevboas@gmail.com)
