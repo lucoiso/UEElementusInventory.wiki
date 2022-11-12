@@ -36,3 +36,12 @@ When you add this component to an actor, you now have the possibility to add ite
 And also, you have the possibility to bind functions to existing delegates of the inventory component, useful to update widgets and perform other tasks:
 
 ![image](https://user-images.githubusercontent.com/77353979/201489408-1d1aadec-4c53-482a-8538-dffeafd20d76.png)
+
+## Helper Functions Library
+
+There are some helper functions exposed to blueprints to assist the dev work with this plugin, avoid the needs to add a lot of calls to load an determined item or to check if a specific data is valid or not:
+
+![image](https://user-images.githubusercontent.com/77353979/201489500-ac44a23d-3a97-4de4-97dc-3d670eed0560.png)
+
+In C++, they have comments about what each function will do: https://github.com/lucoiso/UEElementusInventory/blob/main/Source/ElementusInventory/Public/ElementusInventoryFunctions.h
+
