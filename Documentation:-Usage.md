@@ -44,7 +44,6 @@ There are some helper functions exposed to blueprints to assist the dev work wit
 
 ![image](https://user-images.githubusercontent.com/77353979/201489500-ac44a23d-3a97-4de4-97dc-3d670eed0560.png)
 
-In C++, they have comments about what each function will do:
-
-https://github.com/lucoiso/UEElementusInventory/blob/main/Source/ElementusInventory/Public/ElementusInventoryFunctions.h
+> In C++, all functions have comments about what they do:
+> https://github.com/lucoiso/UEElementusInventory/blob/main/Source/ElementusInventory/Public/ElementusInventoryFunctions.h
 
