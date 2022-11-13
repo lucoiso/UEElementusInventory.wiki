@@ -1,16 +1,19 @@
 # Items Management
 
 ## Accessing editor tools
+
 ![image](https://user-images.githubusercontent.com/77353979/201489929-b0c03a05-f6a0-453a-b238-727e5f4dea17.png)
 
 ## Creating Items
 
 You can use either the UDataAsset creation by selecting UElementusItemData primary asset type or using the Elementus Item Creator window to create new items:
+
 ![image](https://user-images.githubusercontent.com/77353979/201488886-4112afca-378a-4b52-afcc-2582c525bffa.png)
 
 ## Viewing and managing the items in Editor
 
 There's a custom window to view and manage the created items in editor:
+
 ![image](https://user-images.githubusercontent.com/77353979/201488982-88c741c7-5b6a-40ae-a337-57bc3e0f8596.png)
 
 # Actors & Components
@@ -37,9 +40,11 @@ And also, you have the possibility to bind functions to existing delegates of th
 
 ## Helper Functions Library
 
-There are some helper functions exposed to blueprints to assist the dev work with this plugin, avoid the needs to add a lot of calls to load an determined item or to check if a specific data is valid or not:
+There are some helper functions exposed to blueprints to assist the dev work with this plugin, avoid the needs to add a lot of calls to load a determined item or to check if a specific data is valid or not:
 
 ![image](https://user-images.githubusercontent.com/77353979/201489500-ac44a23d-3a97-4de4-97dc-3d670eed0560.png)
 
-In C++, they have comments about what each function will do: https://github.com/lucoiso/UEElementusInventory/blob/main/Source/ElementusInventory/Public/ElementusInventoryFunctions.h
+In C++, they have comments about what each function will do:
+
+https://github.com/lucoiso/UEElementusInventory/blob/main/Source/ElementusInventory/Public/ElementusInventoryFunctions.h
 
