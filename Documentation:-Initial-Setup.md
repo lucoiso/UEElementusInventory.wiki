@@ -5,7 +5,7 @@ Before starting using the plugin, you'll need to setup Asset Manager to work wit
 2. Create a new entry on Primary Asset Types to Scan
 3. Set Primary Asset Type to: ElementusInventory_ItemData
 4. Set Asset Base Class to: ElementusItemData
-5. Add Directories for each folder that will contain items in your project's content
+5. Add Directories for each folder that will contain item datas in your project's content
 
 Example from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus):
 
