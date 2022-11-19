@@ -4,7 +4,6 @@
 A Unreal Engine plugin that provides a Data-Driven Inventory & Items system based on FPrimaryAssetIds and the Asset Manager.
 
 ## Links
-* [Documentation](https://github.com/lucoiso/UEElementusInventory/wiki)
 * [Example Project](https://github.com/lucoiso/UEElementusInventory_Example)
 * [Project Elementus](https://github.com/lucoiso/UEProject_Elementus)
 * [Unreal Engine Forum](https://forums.unrealengine.com/t/free-elementus-inventory-plugin-data-driven-inventory-system/)
