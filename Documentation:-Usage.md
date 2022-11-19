@@ -39,6 +39,11 @@ When you add this component to an actor, you now have the possibility to add ite
 And also, you have the possibility to bind functions to existing delegates of the inventory component, useful to update widgets and perform other tasks:
 
 ![image](https://user-images.githubusercontent.com/77353979/201489408-1d1aadec-4c53-482a-8538-dffeafd20d76.png)
+.h
+
+All functions have comments!
+
+![image](https://user-images.githubusercontent.com/77353979/202873643-1ab735b6-48bb-4962-8205-6d225763bb08.png)
 
 ## Helper Functions Library
 
@@ -47,5 +52,4 @@ There are some helper functions exposed to blueprints to assist the dev work wit
 ![image](https://user-images.githubusercontent.com/77353979/201489500-ac44a23d-3a97-4de4-97dc-3d670eed0560.png)
 
 > In C++, all functions have comments about what they do:
-> https://github.com/lucoiso/UEElementusInventory/blob/main/Source/ElementusInventory/Public/ElementusInventoryFunctions.h
-
+> https://github.com/lucoiso/UEElementusInventory/blob/main/Source/ElementusInventory/Public/ElementusInventoryFunctions
