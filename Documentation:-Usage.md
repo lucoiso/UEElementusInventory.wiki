@@ -116,7 +116,24 @@ If you're trying to load an Item Data and only want to load the texture, you'll 
 
 ![image](https://user-images.githubusercontent.com/77353979/202874084-2f400d31-b251-4e3e-be3f-5fdd5c9687c8.png)
 
+## List of data per Asset Bundle Category
+1. Data  
+a. ItemId  
+b. ItemName  
+c. ItemDescription  
+d. ItemType  
+e. bIsStackable  
+f. ItemValue  
+g. ItemWeight  
+2. SoftData  
+a. ItemObject  
+b. ItemClass  
+3. UI  
+a. ItemIcon  
+b. ItemImage  
+
 ---
 
+More information about Asset Management: https://docs.unrealengine.com/5.1/en-US/asset-management-in-unreal-engine/
 
 
