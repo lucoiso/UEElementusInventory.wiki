@@ -10,9 +10,11 @@ You can use either the UDataAsset creation by selecting UElementusItemData prima
 
 ![image](https://user-images.githubusercontent.com/77353979/201488886-4112afca-378a-4b52-afcc-2582c525bffa.png)
 
+⚠️ Item ID must be unique!
+
 ## Viewing and managing the items in Editor
 
-There's a custom window to view and manage the created items in editor:
+There's a custom window to view and manage the created items in editor where you can filter and order all items that you created in registered directories:
 
 ![image](https://user-images.githubusercontent.com/77353979/201488982-88c741c7-5b6a-40ae-a337-57bc3e0f8596.png)
 
