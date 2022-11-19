@@ -53,3 +53,70 @@ There are some helper functions exposed to blueprints to assist the dev work wit
 
 > In C++, all functions have comments about what they do:
 > https://github.com/lucoiso/UEElementusInventory/blob/main/Source/ElementusInventory/Public/ElementusInventoryFunctions
+
+---
+
+## Returning item data
+
+The current body of item data is:
+
+```
+UCLASS(NotBlueprintable, NotPlaceable, Category = "Elementus Inventory | Classes | Data")
+class ELEMENTUSINVENTORY_API UElementusItemData final : public UPrimaryDataAsset
+{
+	GENERATED_BODY()
+
+public:
+	explicit UElementusItemData(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get());
+
+	FORCEINLINE virtual FPrimaryAssetId GetPrimaryAssetId() const override
+	{
+		return FPrimaryAssetId(TEXT("ElementusInventory_ItemData"), *("Item_" + FString::FromInt(ItemId)));
+	}
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (AssetBundles = "Data"))
+	int32 ItemId;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (AssetBundles = "SoftData"))
+	TSoftObjectPtr<UObject> ItemObject;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (AssetBundles = "SoftData"))
+	TSoftClassPtr<UObject> ItemClass;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (AssetBundles = "Data"))
+	FName ItemName;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (AssetBundles = "Data", MultiLine = "true"))
+	FText ItemDescription;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (AssetBundles = "Data"))
+	EElementusItemType ItemType;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (AssetBundles = "Data"))
+	bool bIsStackable = true;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (AssetBundles = "Data"))
+	float ItemValue;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (UIMin = 0, ClampMin = 0, AssetBundles = "Data"))
+	float ItemWeight;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (AssetBundles = "UI"))
+	TSoftObjectPtr<UTexture2D> ItemIcon;
+
+	UPROPERTY(EditDefaultsOnly, BlueprintReadOnly, Category = "Elementus Inventory", meta = (AssetBundles = "UI"))
+	TSoftObjectPtr<UTexture2D> ItemImage;
+};
+```
+Where you can return specific types of data using the Asset Bundle category.
+
+For example:
+
+If you're trying to load an Item Data and only want to load the texture, you'll only need to load the asset bundle category **UI**:
+
+![image](https://user-images.githubusercontent.com/77353979/202874084-2f400d31-b251-4e3e-be3f-5fdd5c9687c8.png)
+
+---
+
+
+
