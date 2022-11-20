@@ -6,10 +6,10 @@ Before starting using the plugin, you'll need to setup Asset Manager to work wit
 3. Set Primary Asset Type to: ElementusInventory_ItemData
 4. Set Asset Base Class to: ElementusItemData
 5. Add Directories for each folder that will contain item datas in your project's content
+6. Expand Rules and set Cook Rule to Always Cook  
 
 Example from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus):
-
-![image](https://user-images.githubusercontent.com/77353979/201484016-4ead1be6-e369-4875-b0a1-e458b5b8e0a5.png)
+![image](https://user-images.githubusercontent.com/77353979/202920829-a315f203-a7ad-46ec-a075-70428df1c846.png)
 
 ---
 
