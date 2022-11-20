@@ -8,7 +8,8 @@ Before starting using the plugin, you'll need to setup Asset Manager to work wit
 5. Add Directories for each folder that will contain item datas in your project's content
 6. Expand Rules and set Cook Rule to Always Cook  
 
-Example from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus):
+Example from [Project Elementus](https://github.com/lucoiso/UEProject_Elementus):  
+
 ![image](https://user-images.githubusercontent.com/77353979/202920829-a315f203-a7ad-46ec-a075-70428df1c846.png)
 
 ---
