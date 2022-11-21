@@ -1,3 +1,9 @@
+## Enabling Internal Logs
+Type this console command in Editor's CMD:
+```
+log LogElementusInventory_Internal Display
+```
+
 ## Unreal Documentation
 * [Asset Management](https://docs.unrealengine.com/5.1/en-US/asset-management-in-unreal-engine/)
 
