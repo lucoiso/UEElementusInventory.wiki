@@ -1,0 +1,1 @@
+🚧 The entire documentation will be updated/improved. Issue: https://github.com/lucoiso/UEElementusInventory/issues/16
