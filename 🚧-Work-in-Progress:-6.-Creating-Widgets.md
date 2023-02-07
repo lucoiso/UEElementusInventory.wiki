@@ -1,4 +1,4 @@
-# Type: List
+# Inventory Type: List
 [...]
 
 ## Adding Components
