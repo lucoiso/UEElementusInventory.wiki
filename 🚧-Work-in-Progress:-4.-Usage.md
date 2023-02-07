@@ -17,4 +17,8 @@
 [...]
 
 # Debugging
+## Logging
+[...]
+
+## Inventory Status
 [...]
