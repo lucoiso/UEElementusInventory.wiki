@@ -3,21 +3,21 @@ Primary Data Asset that represents the Item in this plugin. This class contains 
 
 This will be explained in a next page, but there's a table of the Asset Bundles used by Asset Manager to load the Soft References:
 
-Property | Asset Bundle|
-|--------------|-----------|
-ItemId          |Data|
-ItemObject      |SoftData|
-ItemClass       |SoftData|
-ItemName        |Data|
-ItemDescription |Data|
-ItemType        |Data|
-bIsStackable    |Data|
-ItemValue       |Data|
-ItemWeight      |Data|
-ItemValue       |Data|
-ItemWeight      |Data|
-ItemIcon        |UI|
-ItemImage       |UI|
+| Property         | Asset Bundle |
+|------------------|--------------|
+| Item Id          | Data         |
+| Item Object      | SoftData     |
+| Item Class       | SoftData     |
+| Item Name        | Data         |
+| Item Description | Data         |
+| ItemType         | Data         |
+| Is Stackable     | Data         |
+| Item Value       | Data         |
+| Item Weight      | Data         |
+| Item Value       | Data         |
+| Item Weight      | Data         |
+| Item Icon        | UI           |
+| Item Image       | UI           |
 
 ## Elementus Item Type
 The category/type of the item.
