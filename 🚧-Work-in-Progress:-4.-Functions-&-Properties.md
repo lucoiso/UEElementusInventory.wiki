@@ -11,3 +11,6 @@
 
 ## Functions
 [...]
+
+# Helper Functions
+## Functions
