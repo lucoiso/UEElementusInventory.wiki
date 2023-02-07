@@ -38,7 +38,7 @@ Possible values:
 * Other
 
 ## Primary Elementus Item Id
-The ID of the Elementus Item Data, this structure is child of FPrimaryAssetId and it's used by the Asset Manager to manage the Elementus Item Data. The form of this ID is always: Item_ITEMID (ITEMID: Property ItemId from UElementusItemData)
+The ID of the Elementus Item Data, this structure is child of FPrimaryAssetId and it's used by the Asset Manager to manage the Elementus Item Data. The form of this ID is always: Item_ITEMID (ITEMID: Property ItemId from UElementusItemData).
 
 ## Elementus Item Info
 Structure containing the Id, Quantity and Tags of an item. This is internally used to store the existing items of a inventory and also to perform modifications while trading, adding or removing items in the inventory. The plugin uses this structure as parameter to perform modifications in the inventory container.
