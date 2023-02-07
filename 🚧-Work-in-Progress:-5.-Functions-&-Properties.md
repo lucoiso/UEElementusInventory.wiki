@@ -5,6 +5,9 @@
 ## Functions
 [...]
 
+## Delegates
+[...]
+
 # Inventory Package
 ## Properties
 [...]
