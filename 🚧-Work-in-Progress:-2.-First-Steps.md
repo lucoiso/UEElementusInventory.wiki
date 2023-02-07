@@ -1,4 +1,5 @@
 # Asset Manager
+## About
 [...]
 
 ## Configuration
@@ -8,6 +9,7 @@
 [...]
 
 # Plugin's Tools
+## About
 [...]
 
 ## Item Creator
