@@ -10,7 +10,7 @@ This will be explained in a next page, but there's a table of the Asset Bundles 
 | Item Class       | SoftData     |
 | Item Name        | Data         |
 | Item Description | Data         |
-| ItemType         | Data         |
+| Item Type        | Data         |
 | Is Stackable     | Data         |
 | Item Value       | Data         |
 | Item Weight      | Data         |
