@@ -18,6 +18,8 @@ This will be explained in a next page, but there's a table of the Asset Bundles 
 | Item Weight      | Data         |
 | Item Icon        | UI           |
 | Item Image       | UI           |
+| Metadatas        | Custom       |
+| Relations        | Custom       |
 
 ## Elementus Item Type
 The category/type of the item.
