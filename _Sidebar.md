@@ -1,1 +1,1 @@
-[Support Me](https://github.com/sponsors/lucoiso)
+[💖 Support Me](https://github.com/sponsors/lucoiso)
