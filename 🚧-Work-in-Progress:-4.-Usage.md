@@ -28,4 +28,4 @@ To add items, you'll have some options:
 * You can enable internal logs via: Project Settings -> Plugins -> Elementus Inventory -> Enable Internal Logs
 
 ## Status & Consumption
-* Inventory Components also contains a function to assist debugging and monitor the consumption
+* Inventory Components also contains a function to assist debugging and monitor the consumption: ```DebugInventory```  
